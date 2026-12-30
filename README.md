@@ -14,3 +14,8 @@ print(f"Hello, {name}!")
 
 numbers = [10, 20, 30]
 print("Total:", sum(numbers))
+// Changes text when a button is clicked
+function greetUser() {
+  const heading = document.querySelector("h1");
+  heading.textContent = "Thanks for clicking!";
+}
