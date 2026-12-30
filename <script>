@@ -5,7 +5,7 @@
 </head>
 <body>
   <h1>Welcome to Neon Hack Lab!</h1>
-  <p>My first website is live.</p>
+  <p>My first website is live.</p>0
 </body>
 </html>
 .modern-btn {
@@ -20,4 +20,9 @@
 
 .modern-btn:hover {
   background-color: #1d4ed8;
+}
+// Changes text when a button is clicked
+function greetUser() {
+  const heading = document.querySelector("h1");
+  heading.textContent = "Thanks for clicking!";
 }
