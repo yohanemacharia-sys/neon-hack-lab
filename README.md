@@ -8,3 +8,8 @@
   <p>My first website is live.</p>
 </body>
 </html>
+name = input("What is your name? ")
+print(f"Hello, {name}!")
+
+numbers = [10, 20, 30]
+print("Total:", sum(numbers))
